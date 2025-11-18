@@ -1,0 +1,72 @@
+.main{
+    width: 1000px;
+    height: 1000px;
+    background-color: red;
+    font-family: sans-serif;
+}
+
+/* Row1 */
+.Row1{
+    width: 100%;
+    height: 100px;
+    color: #fff;
+    font-size: 4em;
+    text-align: center;
+    font-weight: bolder;
+    background-color: purple;
+    text-transform: uppercase;
+}
+
+/* Row2 */
+.Row2{
+    width: 100%;
+    height: 40px;
+    display: flex;
+}
+
+.Row2c1{
+    flex: 1;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    font-weight: bold;
+}
+
+/* Row2 color special classes */
+.home     { background-color: yellowgreen; }
+.about    { background-color: orange; }
+.products { background-color: grey; }
+.gallery  { background-color: skyblue; }
+.contact  { background-color: pink; }
+
+/* Row3 */
+.Row3{
+    width: 100%;
+    height: 200px;
+    background-color: yellow;
+    display: flex;
+}
+
+.Row3left{
+    width: 250px;
+    background-color: hotpink;
+}
+
+.Row3leftr{
+    height: 40px;
+    line-height: 40px;
+    background-color: lightgreen;
+    padding-left: 10px;
+}
+
+.Row3right{
+    width: 750px;
+    height: 200px;
+    background-color: plum;
+}
+
+.Row3right img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
